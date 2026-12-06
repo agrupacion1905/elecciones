@@ -13,26 +13,24 @@ El sitio presenta la identidad de la agrupación, el mensaje de unidad y solidar
 ## Estructura
 
 ```
-docs/                  Sitio publicado por GitHub Pages
-  index.html
-  .nojekyll
-  robots.txt
-  sitemap.xml
-  assets/
-    css/styles.css
-    js/main.js
-    fonts/
-    img/
+index.html             Página principal
+assets/
+  css/styles.css
+  js/main.js
+  fonts/
+  img/
 media-src/             Material original (videos, capturas, logo)
-agent.md               Mensaje base de campaña
+.nojekyll
+robots.txt
+sitemap.xml
 ```
 
-Solo se publica la carpeta `docs/`. Los archivos de `media-src/` quedan como respaldo y no se sirven en el sitio.
+GitHub Pages publica la raíz del repositorio. El material de `media-src/` queda como respaldo y no se usa en la página.
 
 ## Vista local
 
 ```bash
-python3 -m http.server 8765 --directory docs
+python3 -m http.server 8765
 ```
 
 Abrir <http://localhost:8765/>.
@@ -41,16 +39,16 @@ Abrir <http://localhost:8765/>.
 
 1. Ir a **Settings → Pages** del repositorio.
 2. En **Build and deployment**, elegir **Deploy from a branch**.
-3. Seleccionar branch **main** y carpeta **/docs**.
+3. Seleccionar branch **main** y carpeta **/ (root)**.
 4. Guardar y esperar a que GitHub Pages publique el sitio.
 
 La URL final es <https://agrupacion1905.github.io/elecciones/>.
 
 ## Actualización de contenido
 
-- Los textos principales están en `docs/index.html`.
-- Los estilos y la identidad visual están en `docs/assets/css/styles.css`.
-- Las imágenes publicadas están en `docs/assets/img/`.
+- Los textos principales están en `index.html`.
+- Los estilos y la identidad visual están en `assets/css/styles.css`.
+- Las imágenes publicadas están en `assets/img/`.
 - El QR de Instagram se genera una sola vez y se guarda como SVG; no requiere API.
 - Si se reemplazan imágenes, mantener los mismos nombres o actualizar las rutas en `index.html`.
 

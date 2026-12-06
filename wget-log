@@ -1,7 +1,0 @@
---2026-12-05 18:28:51--  https://instagram.fmvd3-1.fna.fbcdn.net/v/t51.82787-15/927917320_17946175053371747_3451708162468728004_n.heic?stp=dst-jpg_e35_tt6
-Loaded CA certificate '/etc/ssl/certs/ca-certificates.crt'
-Resolving instagram.fmvd3-1.fna.fbcdn.net (instagram.fmvd3-1.fna.fbcdn.net)... 2800:a0:10:501:face:b00c:3333:a3f, 179.31.50.32
-Connecting to instagram.fmvd3-1.fna.fbcdn.net (instagram.fmvd3-1.fna.fbcdn.net)|2800:a0:10:501:face:b00c:3333:a3f|:443... connected.
-HTTP request sent, awaiting response... 403 Forbidden
-2026-12-05 18:28:52 ERROR 403: Forbidden.
-
